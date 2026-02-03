@@ -3,7 +3,7 @@
 
 A simple and fun **Meme Generator** built using **React** that allows users to create memes by adding custom text on random meme images fetched from an external API.
 
-🔗 **Live Demo:** https://your-live-link-here
+🔗 **Live Demo:** [https://meme-generator-app-cyan.vercel.app/](https://meme-generator-app-cyan.vercel.app/)
 
 ---
 
@@ -29,5 +29,5 @@ A simple and fun **Meme Generator** built using **React** that allows users to c
 ## 📸 Screenshots
 
 ```md
-![Meme Generator Screenshot](./screenshot.png)
+![Meme Generator Screenshot](./screenshots/meme-generator.png)
 
