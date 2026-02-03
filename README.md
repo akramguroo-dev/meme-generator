@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎭 Meme Generator App
 
 A simple and fun **Meme Generator** built using **React** that allows users to create memes by adding custom text on random meme images fetched from an external API.
@@ -29,3 +30,4 @@ A simple and fun **Meme Generator** built using **React** that allows users to c
 
 ```md
 ![Meme Generator Screenshot](./screenshot.png)
+
